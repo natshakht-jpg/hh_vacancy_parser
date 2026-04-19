@@ -1,0 +1,26 @@
+[
+  {
+    "id": 10000001,
+    "employer_id": 1455,
+    "name": "Python-разработчик",
+    "salary": {"from": 150000, "to": 200000, "currency": "RUR"},
+    "url": "https://hh.ru/vacancy/10000001",
+    "alternate_url": "https://hh.ru/vacancy/10000001"
+  },
+  {
+    "id": 10000002,
+    "employer_id": 1455,
+    "name": "Java-разработчик",
+    "salary": {"from": 140000, "to": 180000, "currency": "RUR"},
+    "url": "https://hh.ru/vacancy/10000002",
+    "alternate_url": "https://hh.ru/vacancy/10000002"
+  },
+  {
+    "id": 10000003,
+    "employer_id": 80,
+    "name": "Аналитик данных",
+    "salary": {"from": 120000, "to": 160000, "currency": "RUR"},
+    "url": "https://hh.ru/vacancy/10000003",
+    "alternate_url": "https://hh.ru/vacancy/10000003"
+  }
+]

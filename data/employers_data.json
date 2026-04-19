@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1455,
+    "name": "Яндекс",
+    "url": "https://api.hh.ru/employers/1455",
+    "alternate_url": "https://hh.ru/employer/1455"
+  },
+  {
+    "id": 80,
+    "name": "Сбер",
+    "url": "https://api.hh.ru/employers/80",
+    "alternate_url": "https://hh.ru/employer/80"
+  },
+  {
+    "id": 78638,
+    "name": "Тинькофф",
+    "url": "https://api.hh.ru/employers/78638",
+    "alternate_url": "https://hh.ru/employer/78638"
+  },
+  {
+    "id": 2180,
+    "name": "Ozon",
+    "url": "https://api.hh.ru/employers/2180",
+    "alternate_url": "https://hh.ru/employer/2180"
+  },
+  {
+    "id": 3776,
+    "name": "Wildberries",
+    "url": "https://api.hh.ru/employers/3776",
+    "alternate_url": "https://hh.ru/employer/3776"
+  },
+  {
+    "id": 87021,
+    "name": "VK",
+    "url": "https://api.hh.ru/employers/87021",
+    "alternate_url": "https://hh.ru/employer/87021"
+  },
+  {
+    "id": 3529,
+    "name": "Avito",
+    "url": "https://api.hh.ru/employers/3529",
+    "alternate_url": "https://hh.ru/employer/3529"
+  },
+  {
+    "id": 2381,
+    "name": "HeadHunter",
+    "url": "https://api.hh.ru/employers/2381",
+    "alternate_url": "https://hh.ru/employer/2381"
+  },
+  {
+    "id": 39305,
+    "name": "2ГИС",
+    "url": "https://api.hh.ru/employers/39305",
+    "alternate_url": "https://hh.ru/employer/39305"
+  },
+  {
+    "id": 1057,
+    "name": "Лаборатория Касперского",
+    "url": "https://api.hh.ru/employers/1057",
+    "alternate_url": "https://hh.ru/employer/1057"
+  }
+]
